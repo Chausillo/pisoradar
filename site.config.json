@@ -3,7 +3,7 @@
   "stores": {
     "edge": "https://microsoftedge.microsoft.com/addons/detail/faodnlojnknncdpicndgdkpddcffmjge",
     "chrome": "PEGA_AQUI",
-    "firefox": "PEGA_AQUI"
+    "firefox": "https://addons.mozilla.org/firefox/addon/pisoradar/"
   },
   "siteUrl": "https://chausillo.github.io/pisoradar/",
   "ownerName": "Alejandro Alvarez",
