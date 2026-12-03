@@ -2,7 +2,7 @@
   "_readme": "Edítalo en GitHub (lápiz ✎) y guarda: la web lo lee sola. Pega los enlaces de tus fichas cuando estén publicadas. Pon también tu nombre (ownerName) y tu email (contactEmail): salen en la política de privacidad y en el pie.",
   "stores": {
     "edge": "https://microsoftedge.microsoft.com/addons/detail/faodnlojnknncdpicndgdkpddcffmjge",
-    "chrome": "PEGA_AQUI",
+    "chrome": "https://chromewebstore.google.com/detail/pisoradar/gkdabcfejmhnafpmefaoaklppjmjpdme",
     "firefox": "https://addons.mozilla.org/firefox/addon/pisoradar/"
   },
   "siteUrl": "https://chausillo.github.io/pisoradar/",
